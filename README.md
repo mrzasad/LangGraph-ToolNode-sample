@@ -1,8 +1,8 @@
 ID: 001
 
-# 🛒 Imtiaz Superstore AI Assistant
+# 🛒 Target Superstore AI Assistant
 
-An AI-powered shopping assistant built with **Streamlit**, **LangGraph**, and **LangChain** for the fictional Pakistani retail chain **Imtiaz Superstore**.
+An AI-powered shopping assistant built with **Streamlit**, **LangGraph**, and **LangChain** for the fictional US retail chain **Target Superstore**.
 
 The assistant supports:
 
@@ -86,7 +86,7 @@ project/
 ├── app.py
 ├── llm.py
 ├── users_data.json
-├── imtiaz_superstore_products.xlsx
+├── superstore_products.xlsx
 ├── .env
 ├── requirements.txt
 └── README.md
